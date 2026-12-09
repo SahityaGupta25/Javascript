@@ -1,0 +1,58 @@
+//Print numbers from 1 to 10 using a for loop.
+
+for(let i = 1;i<=10;i++){
+  console.log(i);
+}
+
+
+//Print all even numbers from 2 to 20.
+
+for(let i = 2;i<=20;i++){
+  if(i%2==0){
+    console.log(i);
+  }
+  else{
+   continue; 
+  }
+}
+
+// Create a function named multiply that takes two numbers and returns their product.
+
+function multiply(x,y){
+  return x*y;
+}
+
+console.log(multiply(5,4));
+
+
+
+//Create a function isEven(num) that returns true if the number is even and false if it is odd.
+
+
+function isEven(w){
+  if (w%2==0){
+    return true;
+  }
+  else{
+    return false;
+  }
+}
+
+
+console.log(isEven(5));
+
+
+
+// Q5. Predict the output
+
+
+10
+
+// Q6. Arrow function
+//Create an arrow function named calculateBill that accepts price and quantity and returns the total bill.
+
+const calculateBill = (p,q) => {
+  return p*q;
+}
+
+console.log(calculateBill(4,4));
