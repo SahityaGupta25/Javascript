@@ -1,0 +1,46 @@
+// 1. Create three variables: your name, your age, and whether you are learning React Native. Print all three.
+
+let name = "Sahitya";
+let age = 66;
+let learning_reactnative = true;
+
+
+//2. Create a variable price = 999 and quantity = 3. Calculate the total amount.
+
+let price = 999;
+let quantity = 3;
+let total = price + quantity;
+
+
+// 3. Check whether a number is even or odd.
+
+let x = 66;
+if (x%2==0){
+  console.log("Even");
+}else{
+  console.log("Odd");
+}
+
+// 4. Create a variable marks = 72. Print Pass if marks are at least 40; otherwise print Fail.
+
+
+let marks = 72;
+if (marks >= 40){
+  console.log("Pass");
+}
+else{
+  console.log("Fail");
+}
+
+
+// 5. What will this code print, and why?
+
+It printed 'Pass' because the numver is greater than 40.
+
+
+
+
+
+
+
+
